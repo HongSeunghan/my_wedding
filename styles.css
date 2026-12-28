@@ -1258,3 +1258,24 @@ a {
     transform: none !important;
   }
 }
+/* 메인 사진 글씨가 얼굴을 가리지 않도록 모바일 위치 조정 */
+@media (max-width: 767px) {
+  .hero__photo {
+    object-position: center 22%;
+  }
+
+  .hero__content {
+    transform: translateY(-42px);
+  }
+
+  .hero__names {
+    font-size: 1.7rem;
+    letter-spacing: 4px;
+    line-height: 1.3;
+    white-space: nowrap;
+  }
+
+  .hero__label {
+    margin-bottom: 0.5rem;
+  }
+}
