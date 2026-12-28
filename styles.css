@@ -1279,3 +1279,13 @@ a {
     margin-bottom: 0.5rem;
   }
 }
+
+
+/* 모바일에서 날짜와 장소만 아래로 이동 */
+@media (max-width: 767px) {
+  .hero__date,
+  .hero__venue {
+    position: relative;
+    top: 110px;
+  }
+}
