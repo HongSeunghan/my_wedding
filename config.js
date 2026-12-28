@@ -67,9 +67,13 @@ const CONFIG = {
   accounts: {
     groom: [
       { role: "신랑", name: "홍승한", bank: "농협은행", number: "302-1489-0438-31" },
+      { role: "신랑 아버지", name: "홍종우", bank: "은행명", number: "계좌번호" },
     ],
     bride: [
       { role: "신부", name: "최유빈", bank: "국민은행", number: "457002-01-398573" },
+{ role: "신부 아버지", name: "최기환", bank: "은행명", number: "계좌번호" },
+{ role: "신부 어머니", name: "강미애", bank: "국민은행", number: "201502-04-020362" },
+    
     ]
   },
 
