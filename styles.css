@@ -1289,3 +1289,54 @@ a {
     top: 110px;
   }
 }
+
+/* 휴대전화 화면 크기에 따른 메인 글씨 위치 조정 */
+@media (max-width: 767px) {
+
+  .hero__content {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    grid-template-rows: auto auto 1fr auto auto;
+    padding: clamp(65px, 11dvh, 125px) 12px
+             calc(180px + var(--safe-bottom));
+    transform: none;
+  }
+
+  /* 영문 제목 */
+  .hero__label {
+    margin-bottom: 8px;
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+  }
+
+  /* 신랑 신부 이름: 화면 상단 */
+  .hero__names {
+    margin: 0;
+    font-size: clamp(1.25rem, 5.2vw, 1.7rem);
+    letter-spacing: 3px;
+    line-height: 1.4;
+    white-space: nowrap;
+  }
+
+  /* 얼굴 부분에 글씨가 나타나지 않도록 여백 확보 */
+  .hero__divider {
+    margin: 0;
+    visibility: hidden;
+  }
+
+  /* 날짜와 장소: 화면 하단 */
+  .hero__date,
+  .hero__venue {
+    position: static;
+    top: auto;
+    font-size: clamp(0.66rem, 2.5vw, 0.8125rem);
+    letter-spacing: 1px;
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  .hero__venue {
+    margin-top: 3px;
+  }
+}
